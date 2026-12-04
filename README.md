@@ -33,8 +33,8 @@ This repository serves as my technical portfolio where I share practical impleme
 
 ## 📫 Connect With Me
 
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/himanshu-dhawan-0768ab336/)
-- GitHub: [My GitHub Profile](https://github.com/cloudwithhimanshu)
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/himanshu-dhawan-0768ab336/)
+- GitHub: [GitHub Profile](https://github.com/cloudwithhimanshu)
 
 ---
 
